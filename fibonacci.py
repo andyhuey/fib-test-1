@@ -2,10 +2,10 @@ import sys
 
 
 def fibonacci(n):
-    a, b = 0, 1
+    current, next_value = 0, 1
     for _ in range(n):
-        yield a
-        a, b = b, a + b
+        yield current
+        current, next_value = next_value, current + next_value
 
 
 if __name__ == "__main__":
